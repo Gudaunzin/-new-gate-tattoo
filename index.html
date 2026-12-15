@@ -1,14 +1,84 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>New Gate Tattoo</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Newgate Tattoo Studio: conheça os trabalhos, artistas e solicite um orçamento.">
+  <title>Newgate Tattoo Studio | Início</title>
+  <link rel="icon" href="assets/img/logo-newgate-gold.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Newgate Tattoo Studio - início">
+      <img src="assets/img/logo-newgate-white.png" alt="" width="38" height="38">
+      <span>Newgate Tattoo <small>STUDIO</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html" aria-current="page">Início</a><a href="projetos.html">Projetos</a><a href="orcamento.html">Orçamento</a><a href="orcamento.html#contato">Contato</a>
+      <div class="dropdown" id="moreDropdown">
+        <button class="dropdown-toggle" id="dropdownToggle" type="button" aria-expanded="false" aria-controls="dropdownMenu">Mais <span aria-hidden="true">⌄</span></button>
+        <div class="dropdown-menu" id="dropdownMenu">
+          <a href="estudio.html">Conheça o estúdio</a>
+          <a href="artistas.html">Conheça os tatuadores</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
 
+<section class="hero-home">
+  <div class="hero-photo"><img src="assets/img/hero-back.png" alt="Tatuagem grande nas costas com composição de caveira e elementos náuticos"></div>
+  <div class="hero-copy">
+    <img class="hero-mark" src="assets/img/logo-newgate-white.png" alt="">
+    <p class="studio-name">Newgate Tattoo <span>STUDIO</span></p>
+    <h1>O sonho que um dia buscamos, hoje eternizamos na nossa pele.</h1>
+    <p>Transformamos histórias, sonhos e momentos em tatuagens feitas para acompanhar você por toda a jornada.</p>
+    <div class="button-row"><a class="button button-primary" href="orcamento.html">Solicitar orçamento</a><span class="hero-note">Conte sua ideia e receba uma orientação de nossos tatuadores.</span></div>
+  </div>
+</section>
+<section class="section container home-projects" aria-labelledby="recentes-title">
+  <div class="section-heading-row"><h2 id="recentes-title">Projetos <em>recentes</em></h2><a class="text-link" href="projetos.html">Ver todos os projetos →</a></div>
+  <div class="home-gallery" id="featureGallery">
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-color-red.png" alt="Tatuagem tradicional colorida em um antebraço"></a>
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-backwork.png" alt="Tatuagem preta de grande composição nas costas"></a>
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-sleeve.png" alt="Tatuagem colorida cobrindo o braço"></a>
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-linework.png" alt="Tatuagem em linhas finas no braço"></a>
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-leaf.png" alt="Tatuagem delicada de ramo de folhas"></a>
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-hand.png" alt="Tatuagem geométrica na mão"></a>
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-floral.png" alt="Tatuagem floral colorida no braço"></a>
+    <a href="projetos.html" class="home-gallery-item"><img src="assets/img/tattoo-fish.png" alt="Tatuagem de peixe em estilo ilustrativo"></a>
+  </div>
+  <div class="home-gallery-action"><button class="button button-secondary js-highlight-toggle" type="button" aria-pressed="false" aria-controls="featureGallery">Destacar trabalhos</button></div>
+</section>
+<section class="artists-teaser" aria-labelledby="artists-title">
+  <div class="container">
+    <div class="section-heading-row"><h2 id="artists-title">Nossos <em>tatuadores</em></h2><a class="text-link" href="artistas.html">Conheça a equipe →</a></div>
+    <div class="artist-poster-grid">
+      <a href="artistas.html#monkey" class="poster-link"><img src="assets/img/artist-monkey.png" alt="Cartaz de tatuador de Monkey D Luffy, cinco anos de experiência"></a>
+      <a href="artistas.html#pedro" class="poster-link"><img src="assets/img/artist-pedro.png" alt="Cartaz de tatuador de Pedro Henrique, doze anos de experiência"></a>
+      <a href="artistas.html#luiz" class="poster-link"><img src="assets/img/artist-luiz.png" alt="Cartaz de tatuador de Luiz J. Eufrazio, doze anos de experiência"></a>
+    </div>
+    <div class="center-action"><a class="button button-primary" href="artistas.html">Ver todos os artistas</a></div>
+  </div>
+</section>
+<section class="section container home-callout">
+  <img src="assets/img/logo-newgate-gold.png" alt="" class="callout-mark">
+  <div><p class="eyebrow">Sua jornada começa aqui</p><h2>Vamos dar vida às <em>suas ideias.</em></h2><p>Conte-nos um pouco sobre o projeto que você tem em mente. Nossa equipe analisará as informações para conversar sobre valores e disponibilidade.</p></div>
+  <a class="button button-primary" href="orcamento.html">Solicitar orçamento</a>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand brand-footer" href="index.html"><img src="assets/img/logo-newgate-white.png" alt="" width="34" height="34"><span>Newgate Tattoo <small>STUDIO</small></span></a>
+    <p>Projeto acadêmico de Autoria Web · <span id="currentYear">2026</span></p>
+    <a class="footer-link" href="orcamento.html#contato">Entre em contato com o estúdio</a>
+  </div>
+</footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>

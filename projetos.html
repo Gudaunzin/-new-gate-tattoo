@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeria de trabalhos e estilos de tatuagem da Newgate Tattoo Studio.">
+  <title>Newgate Tattoo Studio | Projetos</title>
+  <link rel="icon" href="assets/img/logo-newgate-gold.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Newgate Tattoo Studio - início">
+      <img src="assets/img/logo-newgate-white.png" alt="" width="38" height="38">
+      <span>Newgate Tattoo <small>STUDIO</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a><a href="projetos.html" aria-current="page">Projetos</a><a href="orcamento.html">Orçamento</a><a href="orcamento.html#contato">Contato</a>
+      <div class="dropdown" id="moreDropdown">
+        <button class="dropdown-toggle" id="dropdownToggle" type="button" aria-expanded="false" aria-controls="dropdownMenu">Mais <span aria-hidden="true">⌄</span></button>
+        <div class="dropdown-menu" id="dropdownMenu">
+          <a href="estudio.html">Conheça o estúdio</a>
+          <a href="artistas.html">Conheça os tatuadores</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="decorated-intro">
+  <img class="decor-wheel" src="assets/img/ship-wheel.png" alt="" aria-hidden="true">
+  <img class="decor-rope" src="assets/img/rope-ornament.png" alt="" aria-hidden="true">
+  <div class="container intro-center">
+    <img class="intro-mark" src="assets/img/logo-newgate-white.png" alt="">
+    <p class="studio-name">Newgate Tattoo <span>STUDIO</span></p>
+    <h1>Conheça alguns dos trabalhos realizados por nossos artistas.</h1>
+    <p class="intro-subtitle">Transformamos histórias, sonhos e momentos em tatuagens feitas para acompanhar você por toda a jornada.</p>
+  </div>
+</section>
+<section class="section container projects-section">
+  <h2>Procurar por <em>categoria</em></h2>
+  <div class="category-grid" aria-label="Filtrar projetos por categoria">
+    <button class="category-card is-active" type="button" data-filter="all" aria-pressed="true"><img src="assets/img/tattoo-fun.png" alt=""><span>Todas</span></button>
+    <button class="category-card" type="button" data-filter="old-school" aria-pressed="false"><img src="assets/img/tattoo-color-red.png" alt=""><span>Old School</span></button>
+    <button class="category-card" type="button" data-filter="fine-line" aria-pressed="false"><img src="assets/img/tattoo-leaf.png" alt=""><span>Fine Line</span></button>
+    <button class="category-card" type="button" data-filter="oriental" aria-pressed="false"><img src="assets/img/tattoo-sleeve.png" alt=""><span>Oriental</span></button>
+    <button class="category-card" type="button" data-filter="blackwork" aria-pressed="false"><img src="assets/img/tattoo-backwork.png" alt=""><span>Blackwork</span></button>
+    <button class="category-card" type="button" data-filter="colorida" aria-pressed="false"><img src="assets/img/tattoo-floral.png" alt=""><span>Colorida</span></button>
+  </div>
+  <div class="gallery-grid" id="projectGallery">
+    <article class="gallery-item tall" data-category="old-school"><img src="assets/img/tattoo-color-red.png" alt="Tatuagem colorida tradicional com elementos náuticos em um antebraço"><p>Old School · Arte colorida</p></article>
+    <article class="gallery-item" data-category="blackwork"><img src="assets/img/tattoo-backwork.png" alt="Composição de tatuagem preta de grande escala nas costas"><p>Blackwork · Composição nas costas</p></article>
+    <article class="gallery-item tall" data-category="fine-line"><img src="assets/img/tattoo-leaf.png" alt="Tatuagem de ramo de folhas com linhas delicadas"><p>Fine Line · Botânico</p></article>
+    <article class="gallery-item" data-category="oriental"><img src="assets/img/tattoo-sleeve.png" alt="Tatuagem colorida de inspiração oriental no braço"><p>Oriental · Manga colorida</p></article>
+    <article class="gallery-item" data-category="blackwork"><img src="assets/img/tattoo-hand.png" alt="Tatuagem preta geométrica na mão"><p>Blackwork · Geométrico</p></article>
+    <article class="gallery-item tall" data-category="colorida"><img src="assets/img/tattoo-floral.png" alt="Tatuagem floral em cores vivas no braço"><p>Colorida · Floral</p></article>
+    <article class="gallery-item" data-category="old-school"><img src="assets/img/tattoo-traditional.png" alt="Tatuagem tradicional ilustrada em um braço"><p>Old School · Tradicional</p></article>
+    <article class="gallery-item" data-category="blackwork"><img src="assets/img/tattoo-blackwork.png" alt="Tatuagem preta ornamental no braço"><p>Blackwork · Ornamental</p></article>
+    <article class="gallery-item" data-category="colorida"><img src="assets/img/tattoo-fish.png" alt="Tatuagem ilustrativa de peixe em um braço"><p>Colorida · Ilustrativa</p></article>
+    <article class="gallery-item" data-category="fine-line"><img src="assets/img/tattoo-linework.png" alt="Estudo de desenho de tatuagem em linhas finas"><p>Fine Line · Estudo de linhas</p></article>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand brand-footer" href="index.html"><img src="assets/img/logo-newgate-white.png" alt="" width="34" height="34"><span>Newgate Tattoo <small>STUDIO</small></span></a>
+    <p>Projeto acadêmico de Autoria Web · <span id="currentYear">2026</span></p>
+    <a class="footer-link" href="orcamento.html#contato">Entre em contato com o estúdio</a>
+  </div>
+</footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,22 +1,32 @@
-# New Gate Tattoo — Frontend
+# Newgate Tattoo Studio - Projeto de Autoria Web
 
-Projeto desenvolvido para a disciplina **Autoria Web**, ministrada pelo professor **Ciro**.
+Projeto acadêmico em HTML, CSS e JavaScript, organizado em cinco páginas independentes e interligadas.
 
-**Alunos:**
-- Luiz José Eufrásio de Queiroz
-- Pedro Henrique de Queiroz Damião
-## Executar
+## Páginas
+- `index.html` - início, projetos recentes e cartões de artistas.
+- `projetos.html` - categorias filtráveis e galeria de tatuagens.
+- `orcamento.html` - formulário demonstrativo de orçamento e contato.
+- `artistas.html` - cartões de apresentação dos tatuadores.
+- `estudio.html` - apresentação do estúdio, tabela de estilos e listas.
 
-Requer Node.js e npm.
+## Organização
+- `css/style.css` - variáveis do Design System, layout, efeitos e responsividade.
+- `js/script.js` - dropdown, filtros, destaque visual, contagem de imagens, resumo e validação do formulário.
+- `assets/img/` - imagens exportadas do PDF de referência do Figma.
 
-```bash
-npm install
-npm run dev
-```
+## Como abrir
+Abra a pasta no Visual Studio Code e execute `index.html` com Live Server. O projeto não depende de instalação de pacotes.
 
-Para gerar a versão de publicação: `npm run build`.
+## Requisitos implementados
+- Cinco documentos HTML com navegação comum e `aria-current="page"`.
+- Estrutura semântica, títulos organizados, listas, links e imagens com texto alternativo.
+- Tabela com `caption`, `thead`, `tbody` e `th scope`.
+- Formulário com `action`, `method="post"`, `label`, `id`, `name`, `fieldset`, `legend`, vários tipos de campo e validação.
+- JavaScript externo com `addEventListener`, `preventDefault()`, `trim()`, mensagens próximas aos campos, confirmação antes de limpar e filtros.
+- Paleta e tipografia centralizadas em variáveis CSS em `:root`.
 
-## Sobre
+## Observação sobre o formulário
+O envio é interceptado pelo JavaScript para a demonstração acadêmica. Nenhum dado é enviado ou armazenado. Os campos de senha ficam em uma seção demonstrativa e não devem receber senhas pessoais.
 
-React, JSX, CSS e HTML. As telas de início, projetos (com filtro) e orçamento utilizam dados fictícios em `src/data.js`. O formulário demonstra a validação e seleção de arquivos; não envia, armazena nem transmite dados e não realiza agendamentos reais. Não requer FastAPI, banco de dados, WhatsApp ou chaves de API.
-
+## Referência visual
+O layout utiliza como base o arquivo `Newgate TATTOO.pdf` exportado do Figma: barra superior marrom, fundo preto, tipografia serifada, elementos náuticos, cartões dos artistas, madeira e fotografias do portfólio.

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conte sua ideia, escolha um artista e envie uma solicitação demonstrativa de orçamento.">
+  <title>Newgate Tattoo Studio | Orçamento</title>
+  <link rel="icon" href="assets/img/logo-newgate-gold.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Newgate Tattoo Studio - início">
+      <img src="assets/img/logo-newgate-white.png" alt="" width="38" height="38">
+      <span>Newgate Tattoo <small>STUDIO</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a><a href="projetos.html">Projetos</a><a href="orcamento.html" aria-current="page">Orçamento</a><a href="orcamento.html#contato">Contato</a>
+      <div class="dropdown" id="moreDropdown">
+        <button class="dropdown-toggle" id="dropdownToggle" type="button" aria-expanded="false" aria-controls="dropdownMenu">Mais <span aria-hidden="true">⌄</span></button>
+        <div class="dropdown-menu" id="dropdownMenu">
+          <a href="estudio.html">Conheça o estúdio</a>
+          <a href="artistas.html">Conheça os tatuadores</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="decorated-intro compact-intro budget-intro">
+  <img class="decor-wheel" src="assets/img/ship-wheel.png" alt="" aria-hidden="true">
+  <img class="decor-rope" src="assets/img/rope-ornament.png" alt="" aria-hidden="true">
+  <div class="container intro-center">
+    <img class="intro-mark" src="assets/img/logo-newgate-white.png" alt="">
+    <p class="studio-name">Newgate Tattoo <span>STUDIO</span></p>
+    <h1>Vamos dar vida às <em>suas ideias.</em></h1>
+    <p class="intro-subtitle">Conte-nos um pouco sobre o projeto que você tem em mente. Nossa equipe analisará as informações e entrará em contato para conversar sobre valores e disponibilidade.</p>
+  </div>
+</section>
+<section class="section container budget-section" id="contato">
+  <form class="quote-form" id="quoteForm" action="orcamento.html" method="post">
+    <fieldset class="form-section">
+      <legend>Sobre você</legend>
+      <div class="form-grid">
+        <div class="form-field"><label for="nome">Nome *</label><input class="field-control" type="text" id="nome" name="nome" placeholder="Digite seu nome completo" minlength="3" maxlength="80" autocomplete="name" required aria-describedby="nomeError"><small class="field-error" id="nomeError" aria-live="polite"></small></div>
+        <div class="form-field"><label for="telefone">Telefone *</label><input class="field-control" type="tel" id="telefone" name="telefone" placeholder="(84) 99999-9999" pattern="[0-9()+ -]{10,20}" minlength="10" maxlength="20" autocomplete="tel" required aria-describedby="telefoneError"><small class="field-error" id="telefoneError" aria-live="polite"></small></div>
+        <div class="form-field"><label for="email">E-mail (opcional)</label><input class="field-control" type="email" id="email" name="email" placeholder="seuemail@exemplo.com" maxlength="120" autocomplete="email" aria-describedby="emailError"><small class="field-error" id="emailError" aria-live="polite"></small></div>
+        <div class="form-field"><label for="estilo">Estilo desejado *</label><select class="field-control" id="estilo" name="estilo" required aria-describedby="estiloError"><option value="">Selecione uma categoria</option><option value="Old School">Old School</option><option value="Fine Line">Fine Line</option><option value="Oriental">Oriental</option><option value="Blackwork">Blackwork</option><option value="Colorida">Colorida</option><option value="Ainda não sei">Ainda não sei</option></select><small class="field-error" id="estiloError" aria-live="polite"></small></div>
+      </div>
+    </fieldset>
+
+    <fieldset class="form-section artist-choice-fieldset">
+      <legend>Com qual artista deseja trabalhar? *</legend>
+      <div class="artist-choice-grid">
+        <label class="artist-choice" for="artistaMonkey"><input type="radio" id="artistaMonkey" name="artista" value="Monkey D Luffy" required><img src="assets/img/artist-monkey.png" alt=""><span>Monkey D Luffy</span></label>
+        <label class="artist-choice" for="artistaPedro"><input type="radio" id="artistaPedro" name="artista" value="Pedro Henrique"><img src="assets/img/artist-pedro.png" alt=""><span>Pedro Henrique</span></label>
+        <label class="artist-choice" for="artistaLuiz"><input type="radio" id="artistaLuiz" name="artista" value="Luiz J. Eufrazio"><img src="assets/img/artist-luiz.png" alt=""><span>Luiz J. Eufrazio</span></label>
+        <label class="artist-choice" for="artistaTatu"><input type="radio" id="artistaTatu" name="artista" value="Tatu das Tattoo's"><img src="assets/img/artist-tatu.png" alt=""><span>Tatu das Tattoo's</span></label>
+        <label class="artist-choice" for="artistaDanilo"><input type="radio" id="artistaDanilo" name="artista" value="Danilo To de Boa"><img src="assets/img/artist-danilo.png" alt=""><span>Danilo “To de boa”</span></label>
+      </div>
+      <small class="field-error" id="artistaError" aria-live="polite"></small>
+    </fieldset>
+
+    <fieldset class="form-section">
+      <legend>Conte-nos sobre sua ideia</legend>
+      <div class="form-field"><label for="descricao">Descreva sua ideia aqui *</label><textarea class="field-control" id="descricao" name="descricao" rows="5" placeholder="Quanto mais detalhes você compartilhar, melhor poderemos entender o que procura." minlength="20" maxlength="1000" required aria-describedby="descricaoError"></textarea><small class="field-error" id="descricaoError" aria-live="polite"></small></div>
+      <div class="form-field upload-field"><label for="referencias">Possui alguma referência?</label><div class="upload-box"><span>ANEXE SUA(S) REFERÊNCIA(S)</span><input class="field-control" type="file" id="referencias" name="referencias" accept="image/*" multiple aria-describedby="fileHelp"><small id="fileHelp">Você pode selecionar até 5 imagens.</small></div><p id="fileCount" class="field-help" aria-live="polite">Nenhuma imagem selecionada.</p></div>
+    </fieldset>
+
+    <fieldset class="form-section">
+      <legend>Quando você gostaria de fazer sua tatuagem?</legend>
+      <div class="form-grid date-grid">
+        <div class="form-field"><label for="dataPreferida">Data de preferência</label><input class="field-control" type="date" id="dataPreferida" name="data_preferida" aria-describedby="dateHelp"><small class="field-help" id="dateHelp">A data informada é apenas uma preferência para entendermos sua disponibilidade.</small></div>
+        <div class="form-field"><span class="group-label">Período *</span><div class="period-group" id="periodGroup"><label class="period-option" for="manha"><input type="radio" id="manha" name="periodo" value="Manhã" required> Manhã</label><label class="period-option" for="tarde"><input type="radio" id="tarde" name="periodo" value="Tarde"> Tarde</label><label class="period-option" for="noite"><input type="radio" id="noite" name="periodo" value="Noite"> Noite</label></div><small class="field-error" id="periodoError" aria-live="polite"></small></div>
+      </div>
+      <p class="field-help schedule-note">O tempo necessário para realizar uma tatuagem pode variar conforme tamanho, estilo, nível de detalhes e complexidade do projeto. Após analisarmos sua ideia, entraremos em contato para definir o melhor dia e horário para a sessão.</p>
+    </fieldset>
+
+    <details class="demo-password">
+      <summary>Campo demonstrativo de senha (requisito acadêmico)</summary>
+      <p>Estes campos servem apenas para demonstrar o tipo password e a comparação de senhas exigidos na atividade. Não utilize uma senha real.</p>
+      <div class="form-grid">
+        <div class="form-field"><label for="senha">Senha de demonstração</label><input class="field-control" type="password" id="senha" name="senha" placeholder="Mínimo de 8 caracteres" minlength="8" maxlength="32" autocomplete="new-password" aria-describedby="senhaError"><small class="field-error" id="senhaError" aria-live="polite"></small></div>
+        <div class="form-field"><label for="confirmarSenha">Confirmar senha</label><input class="field-control" type="password" id="confirmarSenha" name="confirmar_senha" placeholder="Repita a senha" minlength="8" maxlength="32" autocomplete="new-password" aria-describedby="confirmarSenhaError"><small class="field-error" id="confirmarSenhaError" aria-live="polite"></small></div>
+      </div>
+    </details>
+
+    <div class="form-field consent-field"><label class="checkbox-option" for="ciencia"><input type="checkbox" id="ciencia" name="ciencia_projeto" value="sim" required> Estou ciente de que este é um formulário demonstrativo da atividade acadêmica.</label><small class="field-error" id="cienciaError" aria-live="polite"></small></div>
+
+    <section class="summary-panel" aria-labelledby="summaryTitle">
+      <h2 id="summaryTitle">Deseja finalizar o orçamento?</h2>
+      <div class="summary-grid"><p><strong>Nome:</strong> <span id="summaryName">Aguardando preenchimento</span></p><p><strong>Descrição:</strong> <span id="summaryDescription">Aguardando preenchimento</span></p><p><strong>Telefone:</strong> <span id="summaryPhone">Aguardando preenchimento</span></p><p><strong>Artista:</strong> <span id="summaryArtist">Aguardando escolha</span></p><p><strong>Período:</strong> <span id="summaryPeriod">Aguardando escolha</span></p><p><strong>Preferência de data:</strong> <span id="summaryDate">Não informada</span></p></div>
+    </section>
+    <div class="form-actions"><button class="button button-primary" type="submit">Finalizar orçamento</button><button class="button button-secondary" type="reset">Limpar formulário</button></div>
+    <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+    <p class="required-note">* Campos obrigatórios. Esta demonstração não envia nem armazena os dados.</p>
+  </form>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand brand-footer" href="index.html"><img src="assets/img/logo-newgate-white.png" alt="" width="34" height="34"><span>Newgate Tattoo <small>STUDIO</small></span></a>
+    <p>Projeto acadêmico de Autoria Web · <span id="currentYear">2026</span></p>
+    <a class="footer-link" href="orcamento.html#contato">Entre em contato com o estúdio</a>
+  </div>
+</footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
